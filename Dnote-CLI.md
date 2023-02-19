@@ -1,13 +1,5 @@
 This document contains instructions for the command line interface.
 
-## Change Editor
-
-The following steps document how to change the editor used by Dnote.
-
-1. Open `~/.config/dnote/dnoterc`. It is a yaml file. (In the older versions, it used to be `~/.dnote/dnoterc` 
-2. Edit the value for `editor`
-3. Save and quit.
-
 ## File locations
 
 * `$HOME/.config/dnote/dnoterc` - Dnote configuration
@@ -19,3 +11,10 @@ Dnote respects XDG base directory specification. You can customize the location 
 * `XDG_CONFIG_HOME` - Replaces $HOME for the location of Dnote configuration file
 * `XDG_DATA_HOME` - Replaces $HOME for the location of Dnote database file
 * `XDG_CACHE_HOME` - Replaces $HOME for the Dnote cache directory.
+
+## Configurations
+
+`$HOME/.config/dnote/dnoterc` contains the following configurations.
+
+`editor`: the command to be executed for text editor. e.g. `vim`
+`apiEndpoint`: the API endpoint without trailing slash. e.g. `https://api.getdnote.com`
