@@ -1,0 +1,61 @@
+This wiki documents the self-hosted Dnote server.
+
+## Configuration
+
+The following environment variables can be set. Please also see https://github.com/dnote/dnote/blob/master/SELF_HOSTING.md.
+
+### GO_ENV
+
+The current environment under which the server is running. Set it to `PRODUCTION`.
+
+### OnPremise
+
+Whether the server is being self-hosted. Set it to `true`.
+
+### DBHost
+
+Database host URL (e.g. `localhost`).
+
+### DBPort
+
+Port for the database (e.g. `5432`).
+
+### DBName
+
+Name of the database (e.g. `dnote`).
+
+### DBUser
+
+User for the database.
+
+### DBPassword
+
+Password for the database user.
+
+### WebURL
+
+The URL for the server.
+
+### SmtpHost
+
+SmtpHost
+
+### SmtpPort
+
+SmtpPort
+
+### SmtpUsername
+
+SmtpUsername
+
+### SmtpPassword
+
+SmtpPassword
+
+### DisableRegistration
+
+Whether to disable registration for the new user (e.g. `false`). You might choose to set this to true after you create your own account, if you don't intend to share your self-hosted Dnote server with someone else.
+
+
+
+
