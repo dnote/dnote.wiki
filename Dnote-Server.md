@@ -147,6 +147,7 @@ Note. Please see previous sections for its shape.
 POST - `/v3/notes/`
 
 #### Request Params
+
 | Key  | Type  | Description  | Required  |
 |---|---|---|---|
 | book_uuid  | string  | UID for the book the note will belong to | Yes | 
@@ -160,3 +161,39 @@ POST - `/v3/notes/`
 |---|---|---|
 | result  | Note  | Note |
 
+
+### Delete note
+
+DELETE - `/v3/notes/{noteUUID}`
+
+#### Request Params
+
+None.
+
+#### Response
+
+| Key  | Type  | Description  |
+|---|---|---|
+| status  | number | HTTP status |
+| result  | Note  | Note |
+
+
+### Update note
+
+PATCH - `/v3/notes/{noteUUID}`
+
+#### Request Params
+
+
+| Key  | Type  | Description  | Required  |
+|---|---|---|---|
+| book_uuid  | string  | UID for the book the note will belong to |  | 
+| content | string  | The content of the note |  | 
+| public  | number  | Not used |  | 
+
+#### Response
+
+| Key  | Type  | Description  |
+|---|---|---|
+| status  | number | HTTP status |
+| result  | Note  | Note |
