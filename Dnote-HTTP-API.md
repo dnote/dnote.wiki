@@ -1,10 +1,11 @@
 ## API
 
-The API request and response payloads use JSON.
+The API request and response payloads use JSON. Set HTTP header `Content-Type: application/json` to use JSON.
 
-For all APIs other than "sign in", set HTTP header "Authorization" to `Bearer [your session key]` to authenticate.
+### How to authenticate
 
-Obtain the session key using the "sign in" API.
+* Obtain the session key using the "sign in" API.
+* Set HTTP header "Authorization" to `Bearer [your session key]` to authenticate.
 
 ### Sign in
 
