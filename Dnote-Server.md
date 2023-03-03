@@ -223,3 +223,16 @@ A book is:
 | created_at  | string | a timestamp for creation |
 | updated_at  | string | a timestamp for the last update |
 | label  | string | The name of the book |
+
+
+### Get book
+
+PATCH - `/v3/books/{bookUUID}`
+
+#### Request Params
+
+None.
+
+#### Response
+
+A book. Please see previous session for the shape of a book.
