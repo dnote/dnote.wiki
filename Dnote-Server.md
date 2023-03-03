@@ -258,7 +258,7 @@ POST - `/v3/books/`
 
 ### Update book
 
-PATCH - `/v3/books/`
+PATCH - `/v3/books/{bookUUID}`
 
 #### Request Params
 
@@ -272,3 +272,18 @@ PATCH - `/v3/books/`
 |---|---|---|
 | book  | Book  | book |
 
+
+### Delete book
+
+Delete - `/v3/books/{bookUUID}`
+
+#### Request Params
+
+None
+
+#### Response
+
+| Key  | Type  | Description  |
+|---|---|---|
+| status  | number  | an HTTP status |
+| book  | Book  | book |
