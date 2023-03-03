@@ -56,6 +56,29 @@ SmtpPassword
 
 Whether to disable registration for the new user (e.g. `false`). You might choose to set this to true after you create your own account, if you don't intend to share your self-hosted Dnote server with someone else.
 
+## API
+
+The API request and response payloads use JSON.
+
+### Sign in
+
+`/api/v3/signin`
+
+#### Request 
+
+| Key  | Type  | Description  | Required  |
+|---|---|---|---|
+| email  | string  | Email address for the account  | Yes  |
+| password  |  string | Password for the account  | Yes  |
+
+#### Response
+
+| Key  | Type  | Description  |
+|---|---|---|---|
+| key  | string  | The secret session key |
+| expires_at  |  number | Unix timestamp of when the session key expires  |
 
 
 
+
+### Sign out
