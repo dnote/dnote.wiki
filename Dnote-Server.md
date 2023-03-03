@@ -255,3 +255,20 @@ POST - `/v3/books/`
 | book  | Book  | book |
 
 
+
+### Update book
+
+PATCH - `/v3/books/`
+
+#### Request Params
+
+| Key  | Type  | Description  | Required  |
+|---|---|---|---|
+| name  | string |  The name of the book |  | 
+
+#### Response
+
+| Key  | Type  | Description  |
+|---|---|---|
+| book  | Book  | book |
+
