@@ -64,7 +64,7 @@ The API request and response payloads use JSON.
 
 `/api/v3/signin`
 
-#### Request 
+#### Request Params
 
 | Key  | Type  | Description  | Required  |
 |---|---|---|---|
@@ -79,6 +79,16 @@ The API request and response payloads use JSON.
 | expires_at  |  number | Unix timestamp of when the session key expires  |
 
 
-
-
 ### Sign out
+
+`/api/v3/signout`
+
+Expires the given session key.
+
+#### Request Params
+
+None. Set HTTP header "Authorization" to `Bearer [your session key]`.
+
+#### Response
+
+HTTP 204 if successful.
