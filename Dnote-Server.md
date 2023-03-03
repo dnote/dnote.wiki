@@ -142,3 +142,21 @@ None.
 Note. Please see previous sections for its shape.
 
 
+### Create note
+
+POST - `/v3/notes/`
+
+#### Request Params
+| Key  | Type  | Description  | Required  |
+|---|---|---|
+| book_uuid  | string  | UID for the book the note will belong to | Yes | 
+| content | string  | The content of the note | Yes | 
+| added_on  | number  | Unix timestamp of creation |  | 
+| edited_on  | number  | Unix timestamp of last edit |  | 
+
+#### Response
+
+| Key  | Type  | Description  |
+|---|---|---|
+| result  | Note  | Note |
+
