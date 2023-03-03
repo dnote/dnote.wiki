@@ -1,4 +1,4 @@
-This wiki documents the self-hosted Dnote server.
+This wiki documents the configuration options for the self-hosted Dnote server.
 
 ## Configuration
 
