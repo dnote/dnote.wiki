@@ -127,3 +127,18 @@ Note is
 | usn  |  number | an internal mechanism used for sync  |
 | book  |  Book | The book that the note belong to  |
 | user  |  User | User that created the note  |
+
+
+### Show note
+
+`/v3/notes/{noteUUID}`
+
+#### Request Params
+
+None.
+
+#### Response
+
+Note. Please see previous sections for its shape.
+
+
