@@ -92,3 +92,33 @@ None. Set HTTP header "Authorization" to `Bearer [your session key]`.
 #### Response
 
 HTTP 204 if successful.
+
+### Get notes
+
+`/v3/notes/`
+
+#### Request Params
+
+| Key  | Type  | Description  | Required  |
+|---|---|---|---|
+| year  | string  | The year in which notes are created  |   |
+| month  |  string | The month in which notes are created  |   |
+| books  |  []string | The list of books to which notes belong  |   |
+| page  |  number | The page of the search result  |   |
+| q  |  string | a string to match for full text search  |   |
+
+#### Response
+
+| Key  | Type  | Description  |
+|---|---|---|
+| notes  | []Note  | Notes |
+| total  |  number | The total number of results  |
+
+Note is
+
+| Key  | Type  | Description  |
+|---|---|---|
+| uuid  | []Note  | Notes |
+| created_at  |  number | The total number of results  |
+| created_at  |  number | The total number of results  |
+| created_at  |  number | The total number of results  |
