@@ -197,3 +197,29 @@ PATCH - `/v3/notes/{noteUUID}`
 |---|---|---|
 | status  | number | HTTP status |
 | result  | Note  | Note |
+
+
+### Get books
+
+PATCH - `/v3/books`
+
+#### Request Params
+
+
+| Key  | Type  | Description  | Required  |
+|---|---|---|---|
+| name  | string  | name to match for the books |  | 
+
+#### Response
+
+A list of books.
+
+A book is:
+
+| Key  | Type  | Description  |
+|---|---|---|
+| uuid  | string | UUID for the book |
+| usn  | string | an internal mechanism |
+| created_at  | string | a timestamp for creation |
+| updated_at  | string | a timestamp for the last update |
+| label  | string | The name of the book |
