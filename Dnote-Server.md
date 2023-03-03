@@ -118,7 +118,12 @@ Note is
 
 | Key  | Type  | Description  |
 |---|---|---|
-| uuid  | []Note  | Notes |
-| created_at  |  number | The total number of results  |
-| created_at  |  number | The total number of results  |
-| created_at  |  number | The total number of results  |
+| uuid  | string  | Notes |
+| created_at  |  timestamp | a timestmap  |
+| updated_at  |  timestamp | a timestmap |
+| body  |  string | The content of note  |
+| added_on  |  number | Unix timestamp for when note is added  |
+| public  |  bool | Currently always true  |
+| usn  |  number | an internal mechanism used for sync  |
+| book  |  Book | The book that the note belong to  |
+| user  |  User | User that created the note  |
