@@ -4,6 +4,8 @@ The API request and response payloads use JSON.
 
 For all APIs other than "sign in", set HTTP header "Authorization" to `Bearer [your session key]` to authenticate.
 
+Obtain the session key using the "sign in" API.
+
 ### Sign in
 
 `/api/v3/signin`
