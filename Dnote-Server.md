@@ -74,7 +74,7 @@ The API request and response payloads use JSON.
 #### Response
 
 | Key  | Type  | Description  |
-|---|---|---|---|
+|---|---|---|
 | key  | string  | The secret session key |
 | expires_at  |  number | Unix timestamp of when the session key expires  |
 
