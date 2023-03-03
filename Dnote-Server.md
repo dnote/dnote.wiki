@@ -236,3 +236,22 @@ None.
 #### Response
 
 A book. Please see previous session for the shape of a book.
+
+
+### Create book
+
+POST - `/v3/books/`
+
+#### Request Params
+
+| Key  | Type  | Description  | Required  |
+|---|---|---|---|
+| name  | string |  The name of the book | Yes | 
+
+#### Response
+
+| Key  | Type  | Description  |
+|---|---|---|
+| book  | Book  | book |
+
+
