@@ -7,6 +7,12 @@ The API request and response payloads use JSON. Set HTTP header `Content-Type: a
 * Obtain the session key using the "sign in" API.
 * Set HTTP header "Authorization" to `Bearer [your session key]` to authenticate.
 
+Example
+
+```
+$ curl http://localhost:3000/api/v3/notes -H "Authorization: Bearer MyLpsk2o/qidblP0yiGdgPNgZZp2q3WJdp5GFGaaoMs="
+```
+
 ### Sign in
 
 `/api/v3/signin`
