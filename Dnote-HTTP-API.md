@@ -25,6 +25,13 @@ The API request and response payloads use JSON. Set HTTP header `Content-Type: a
 | key  | string  | The secret session key |
 | expires_at  |  number | Unix timestamp of when the session key expires  |
 
+#### Example
+
+```
+$ curl -X POST http://localhost:3000/api/v3/signin -d '{"email": "alice@example.com", "password": "randompassword"}' -H "Content-Type: application/json"
+{"key":"MyLpsk2o/qidblP0yiGdgPNgZZp2q3WJdp5GFGaaoMs=","expires_at":1686526664
+```
+
 
 ### Sign out
 
