@@ -122,6 +122,12 @@ POST - `/v3/notes/`
 | result  | Note  | Note |
 
 
+#### Example
+
+```
+$ curl -X POST http://localhost:3000/api/v3/notes -H "Authorization: Bearer MyLpsk2o/qidblP0yiGdgPNgZZp2q3WJdp5GFGaaoMs=" -H "Content-Type: application/json" -d '{"book_uuid": "bdf6cadb-38da-49d1-bbc8-98f8bcdd3ff7", "content": "my note content"}
+```
+
 ### Delete note
 
 DELETE - `/v3/notes/{noteUUID}`
