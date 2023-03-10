@@ -16,8 +16,8 @@ Dnote respects XDG base directory specification. You can customize the location 
 
 `$HOME/.config/dnote/dnoterc` contains the following configurations.
 
-`editor`: the command to be executed for text editor. e.g. `vim`
-`apiEndpoint`: the API endpoint without trailing slash. e.g. `https://api.getdnote.com`
+* `editor`: the command to be executed for text editor. e.g. `vim`
+* `apiEndpoint`: the API endpoint without trailing slash. e.g. `https://api.getdnote.com`
 
 ## Commands
 
