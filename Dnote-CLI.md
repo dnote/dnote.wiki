@@ -36,7 +36,7 @@ $ dnote v js
 
 ### Zsh
 
-If you use [oh-my-zsh](https://github.com/ohmyzsh/ohmyzsh), **you can automatically use auto-completion feature** oh-my-zsh already comes with Dnote plugin by default.
+If you use [oh-my-zsh](https://github.com/ohmyzsh/ohmyzsh), **you can automatically use auto-completion feature** because oh-my-zsh already comes with Dnote plugin by default.
 
 If you do not use oh-my-zsh, download https://github.com/dnote/dnote/blob/b47c792d5fcf610db103ab49c57862e49333e13f/pkg/cli/dnote-completion.zsh and save it as `/usr/local/share/zsh/site-functions/dnote`.
 
