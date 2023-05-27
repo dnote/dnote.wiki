@@ -14,10 +14,11 @@ Dnote respects XDG base directory specification. You can customize the location 
 
 ## Configurations
 
-`$HOME/.config/dnote/dnoterc` contains the following configurations.
+`$HOME/.config/denableUpgradeChecknote/dnoterc` contains the following configurations.
 
 * `editor`: the command to be executed for text editor. e.g. `vim`
 * `apiEndpoint`: the API endpoint without trailing slash. e.g. `https://api.getdnote.com`
+* `enableUpgradeCheck`: a boolean indicating whether to automatically check update. (`true` or `false`)
 
 ## Commands
 
