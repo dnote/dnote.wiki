@@ -167,7 +167,7 @@ PATCH - `/v3/notes/{noteUUID}`
 
 ### Get books
 
-PATCH - `/v3/books`
+GET - `/v3/books`
 
 #### Request Params
 
