@@ -1,1 +1,0 @@
-Run: `VERSION=v0.1.2 make`. Replace the version with the relevant value.
